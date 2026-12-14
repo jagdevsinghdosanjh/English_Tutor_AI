@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f7f4"><title>Bright English — learn at your pace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home"><span class="brand-mark">b<span>✦</span></span><span>bright<span class="brand-light">english</span></span></a>
+    <div class="side-label">YOUR SPACE</div>
+    <nav class="nav-list" aria-label="Main navigation">
+      <button class="nav-item active" data-view="home"><span>⌂</span> Home</button>
+      <button class="nav-item" data-view="tutor"><span>✳</span> AI tutor <i class="live-dot"></i></button>
+      <button class="nav-item" data-view="lessons"><span>▤</span> Lessons</button>
+      <button class="nav-item" data-view="practice"><span>◉</span> Quick practice</button>
+      <button class="nav-item" data-view="vocabulary"><span>⌕</span> My vocabulary</button>
+      <button class="nav-item" data-view="progress"><span>↗</span> My progress</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="daily-card"><div class="daily-icon">☀</div><strong>Little by little</strong><p>Five minutes today is a lovely start.</p><button data-view="lessons">Find a lesson <span>→</span></button></div><div class="side-profile"><div class="avatar">J</div><div><strong id="side-name">Jamie Parker</strong><small>Beginner · A1</small></div><button id="profile-button" aria-label="Profile">···</button></div></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="mobile-menu" id="mobile-menu" aria-label="Open menu">☰</button><div class="crumb">My learning <span>/</span> <b id="page-crumb">Home</b></div><div class="top-actions"><button class="icon-button" id="help-button" title="Help">?</button><div class="streak-pill">🔥 <b id="streak-count">3</b><span>day streak</span></div><div class="avatar small-avatar" id="top-avatar">J</div></div></header>
+    <div class="content" id="content"></div>
+    <footer>Made for curious minds <span>✦</span> Keep showing up for yourself.</footer>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/api.js" defer></script>
+<script src="js/auth.js" defer></script>
+<script src="js/app.js" defer></script>
+</body></html>
